@@ -1,32 +1,34 @@
 # abderrahmanettalhaoui.com
 
-Source for my personal site, [abderrahmanettalhaoui.com](https://abderrahmanettalhaoui.com).
+The personal site of **Abderrahman Ettalhaoui**, founder of OVA MARCOM: what he builds, how each system works, and demos that run in the browser.
 
-This repository is the public home for that source. It is built and run from my machine; the code lands here with the first push to `main`.
+**Live:** https://abderrahmanettalhaoui.com
 
-## Status
+![The site on desktop](site-desktop.png)
 
-Empty on purpose apart from this file, waiting for the first push.
+## What the site is
 
-## Push an existing local folder
+A single page in four languages (Darija, French, Arabic and English), with sections for work, services, skills, about and contact.
 
-If the folder is already a git repository with commits:
+The services section covers six areas: AI agents, chatbots, automation, smart contracts, dApps and UI/UX. Each card opens into how the system actually works, and each one runs a small demo in the browser, no account and no install.
 
-```bash
-git remote add origin https://github.com/Ovamarcom/abderrahmanettalhaoui.com.git
-git branch -M main
-git push -u origin main
-```
+The phone agent, OVA RADAR and the engineering work behind them are at [github.com/Ovamarcom](https://github.com/Ovamarcom).
 
-If it is not a repository yet:
+## Who it is for
 
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/Ovamarcom/abderrahmanettalhaoui.com.git
-git push -u origin main
-```
+Founders and teams who need a system built and want to see it work before they commit: agents, assistants, automations, on-chain programs and the interfaces around them.
 
-Before the first push, keep secrets and build output out of the repository: `.env`, `.env.local`, `node_modules/` and any build directory belong in `.gitignore`.
+## What a visitor can do
+
+- Read how each of the six services is built, not just what it costs.
+- Open a demo and use it directly in the page.
+- Switch language without leaving the page.
+- Start a project or write to contact@ovamarcom.tech.
+
+## On mobile
+
+![The site on a phone](site-mobile.png)
+
+## Source
+
+The source code is private. This repository is the public home for the site itself: what it is, how it is organised and what it looks like.
