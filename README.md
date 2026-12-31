@@ -32,3 +32,5 @@ Founders and teams who need a system built and want to see it work before they c
 ## Source
 
 The source code is private. This repository is the public home for the site itself: what it is, how it is organised and what it looks like.
+
+The corrected intro wordmark and share card are in [wordmark-fix/](wordmark-fix/), ready to drop into the local Astro project.
